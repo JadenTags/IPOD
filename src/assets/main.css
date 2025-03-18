@@ -1,0 +1,55 @@
+::-webkit-scrollbar {
+  display: none;
+}
+
+.v-btn--disabled {
+  opacity: 100% !important;
+}
+
+.screensaver {
+  position: absolute;
+  z-index: 1 !important;
+  height: 100%;
+  width: 50%;
+}
+
+.transition {
+  position: absolute;
+  padding: 0 !important;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.display1-leave-active,
+.display1-enter-active {
+  transition: all var(--transition-time);
+}
+.display1-enter-from,
+.display1-leave-to {
+  transform: translateX(-100%);
+}
+
+.display2-leave-active,
+.display2-enter-active {
+  transition: all var(--transition-time);
+}
+.display2-enter-from,
+.display2-leave-to {
+  transform: translateX(100%);
+}
+
+@font-face {
+  font-family: 'HelveticaNeueBold';
+  src: url('./fonts/helvetica-neue-5/HelveticaNeueBold.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'HelveticaNeueBlack';
+  src: url('./fonts/helvetica-neue-5/HelveticaNeueBlack.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'HelveticaNeueMedium';
+  src: url('./fonts/helvetica-neue-5/HelveticaNeueMedium.otf') format('truetype');
+}
